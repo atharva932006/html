@@ -1,0 +1,207 @@
+<html>
+<head>
+    <title>CSS Box Model – Complete Practice Lab</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 40px;
+            border-radius: 8px;
+        }
+
+        .box {
+            width: 300px;
+            background-color: #e6e6e6;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        .task2 {
+    padding: 10px 30px;   
+    border: 4px dashed blue;
+}
+
+        .task3 {
+    margin: 0;
+    padding: 4px 8px;   
+    border: 2px solid red;
+}
+
+        .task4 {
+    padding: 15px;
+    border: 2px solid gray;
+}
+
+        .task5 {
+    width: 300px;
+    padding: 20px;
+    border: 4px solid purple;
+    box-sizing: border-box;
+}
+
+        .task6 {
+    padding: 0;
+    border: 2px solid grey;
+}
+
+        .task6 img {
+    display: block;
+    margin: 0;
+}
+
+        .task7 {
+    padding: 15px;
+    border: 2px solid gray;
+    margin: 15px 0;
+}
+
+        .task8 {
+    padding: 15px;
+    border: 2px solid black;
+}
+
+        .task9 {
+    width: 300px;
+    padding: 20px;
+    border: 3px solid green;
+    box-sizing: border-box;
+}
+
+        .task10 {
+    padding: 15px;
+    border: 2px solid black;
+}
+
+        .task11 {
+    padding: 0 20px;
+    border: 2px solid orange;
+}
+
+        .task12 {
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+}
+
+    </style>
+</head>
+
+<body>
+
+<h1>CSS Box Model – Complete Practice Lab</h1>
+<p style="text-align:center;">
+    Complete all tasks using <strong>padding, border, margin, and box-sizing</strong>.
+    Use DevTools to inspect the box model.
+</p>
+
+<div class="section">
+    <h2>Task 1: Basic Box Model</h2>
+    <div class="box task1">
+        Simple text content
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 2: Different Sides</h2>
+    <div class="box task2">
+        Left & right spacing should be larger
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 3: Vertical Spacing</h2>
+    <div class="box task3">
+        Control vertical spacing
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 4: Image Padding</h2>
+    <div class="box task4">
+        <img src="https://gumlet.assettype.com/newslaundry/2022-05/b877f6e2-8efd-4d06-85e8-84a3f0c17903/Image_1.jpg">
+        <p>Text should not touch border</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 5: Box Sizing</h2>
+    <div class="box task5">
+        Keep total width 300px
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 6: Image Touching Border</h2>
+    <div class="box task6">
+        <img src="data:image/jpeg;base64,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">
+        <p>Fix spacing using padding</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 7: Separate Cards</h2>
+    <div class="box task7">Card One</div>
+    <div class="box task7">Card Two</div>
+</div>
+
+<div class="section">
+    <h2>Task 8: Padding or Margin?</h2>
+    <div class="box task8">
+        Text should not touch border
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 9: Fix Width</h2>
+    <div class="box task9">
+        Width must stay 300px
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 10: Image Card</h2>
+    <div class="box task10">
+        <img src="http://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg">
+        <h3>Card Title</h3>
+        <p>Spacing must look clean</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 11: Horizontal Padding</h2>
+    <div class="box task11">
+        Left & right spacing only
+    </div>
+</div>
+
+<div class="section">
+    <h2>Task 12: Product Card (Final)</h2>
+    <div class="box task12">
+        <img src="http://images.pexels.com/photos/788946/pexels-photo-788946.jpeg">
+        <h3>Product Name</h3>
+        <p>Description goes here</p>
+        <p><strong>$99</strong></p>
+    </div>
+</div>
+
+</body>
+</html>
